@@ -1,0 +1,9 @@
+def word_frequency(text):
+    counts = {}
+    for word in text.lower().split():
+        counts[word] = counts.get(word, 0) + 1
+    return counts
+
+sample = "Python is easy to learn and Python is powerful"
+print(word_frequency(sample))
+# Output: {'python': 2, 'is': 2, 'easy': 1, 'to': 1, 'learn': 1, 'and': 1, 'powerful': 1}
