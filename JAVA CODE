@@ -11,3 +11,4 @@ public class Greeting {
         scanner.close();
     }
 }
+//i have made some changes
