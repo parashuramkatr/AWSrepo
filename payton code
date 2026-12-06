@@ -1,0 +1,13 @@
+def greet_user(name):
+  return f"Hello, {name}! Ready to write some Python?"
+
+
+def countdown(start):
+  for number in range(start, 0, -1):
+    print(number)
+  print("Go!")
+
+
+user_name = input("What's your name? ").strip() or "friend"
+print(greet_user(user_name))
+countdown(3)
